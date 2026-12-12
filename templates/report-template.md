@@ -19,7 +19,7 @@ new_finding_keys: {{new_finding_keys}}
 notable_findings: {{notable_findings}}
 skill_version: {{git_sha_or_version}}
 ledger_updated_at: {{ledger_updated_at}}
-tags: [attribution-audit, orbit, {{client_tag}}]
+tags: []  # vault tag taxonomy is closed (~/Obsidian/Vault/CLAUDE.md); none of its tags fit an audit report
 ---
 
 <!--
