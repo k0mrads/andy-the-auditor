@@ -99,7 +99,7 @@ ANCHORS=(
   "countedPaidBookings-cte|api/ads/_drilldown-sql.ts|export function countedPaidBookings(|brace|invariants/orbit.md#paid-attribution-rule|counted-bookings CTE (28d click gate + exclusions + primary anchor + counts_as_separate)"
   "paidConversionsByObject-union|api/ads/_drilldown-sql.ts|export function paidConversionsByObject(|brace|invariants/orbit.md#paid-attribution-rule|counted UNION semantics for paid_leads/paid_booked per meta object"
   "clientWindow-tz-builder|api/ads/_drilldown-sql.ts|export function clientWindow(|brace|invariants/orbit.md#window|DST-aware tz window builder"
-  "cpl-cpbc-formulas|api/ads/overview.ts|c.cpl = counts.paidLeads|+1|invariants/orbit.md#orbit-e3|CPL and CPBC formulas"
+  "cpl-cpbc-formulas|api/ads/overview.ts|c.cpl = c.spend > 0 && counts.paidLeads|+1|invariants/orbit.md#orbit-e3|CPL and CPBC formulas"
   "overview-aggregation|api/ads/overview.ts|let spend = 0;|until@cpbc: anyCallsKnown@1|invariants/orbit.md#orbit-e4|cross-client SUM aggregation"
   "fetchGhlCountsFromNeon-union|api/ads/_sources.ts|async function fetchGhlCountsFromNeon(|brace|invariants/orbit.md#paid-attribution-rule|counted UNION for paid_leads + counted bookings count (overview KPI, all clients)"
   "requireSession-audit-bypass|api/_db.ts|const auditToken = process.env.AUDIT_TOKEN|until@expiresAt: new Date@2|invariants/orbit.md#account-credentials|AUDIT_TOKEN bearer bypass"

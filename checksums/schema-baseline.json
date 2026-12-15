@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generated_at": "2026-11-03T09:08:43Z",
+  "generated_at": "2026-12-15T09:20:44Z",
   "source": "drizzle/schema.ts",
-  "source_ref": "origin/main@7dc1dfd",
+  "source_ref": "origin/main@a4879f7a",
   "tables": {
     "ads_clients_config": {
       "line_start": 230,
@@ -59,14 +59,14 @@
       "columns": "appointmentDate,appointmentId,bookedAt,calendarId,calendarName,clientId,contactId,raw,status,syncedAt"
     },
     "fmt_catalog": {
-      "line_start": 1974,
-      "line_end": 1991,
+      "line_start": 2011,
+      "line_end": 2028,
       "hash": "sha256:6a89d1ea5950fdf8e97572f423422b43eece783c325090f5284647d8d994e1e2",
       "columns": "anchor,aspectRatios,brandInjection,displayName,effortTier,formatId,formatType,funnelStageBias,meta,name,origin,provenForClients,specFile,syncedAt,vertical,visualSignature"
     },
     "fmt_usage": {
-      "line_start": 1996,
-      "line_end": 2019,
+      "line_start": 2033,
+      "line_end": 2056,
       "hash": "sha256:f4f325f7de9010824cc41b2b16e45a7993f23db224c99c2c836575772d7f188a",
       "columns": "adId,batchId,clientId,createdAt,formatId,formatType,funnelStage,meta,ratio,slotId,source,uploadedAt"
     }

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-11-03T09:08:43Z",
-  "source_ref": "origin/main@7dc1dfd",
+  "generated_at": "2026-12-15T09:20:44Z",
+  "source_ref": "origin/main@a4879f7a",
   "anchors": [
     {
       "id": "isLastTouchPaid-predicate",
@@ -39,8 +39,8 @@
     {
       "id": "paidConversionsByObject-union",
       "file": "api/ads/_drilldown-sql.ts",
-      "line_start": 489,
-      "line_end": 541,
+      "line_start": 527,
+      "line_end": 579,
       "start_pattern": "export function paidConversionsByObject(",
       "end_spec": "brace",
       "hash": "sha256:5f0defb1a537ca0ab5b41a85dca71caa7c800507f0c992015005075dab993684",
@@ -50,33 +50,33 @@
     {
       "id": "clientWindow-tz-builder",
       "file": "api/ads/_drilldown-sql.ts",
-      "line_start": 417,
-      "line_end": 424,
+      "line_start": 457,
+      "line_end": 462,
       "start_pattern": "export function clientWindow(",
       "end_spec": "brace",
-      "hash": "sha256:bfadb9fa488e6c62debc28838ca42071cf07628cf18df2a61d422f7f4efe7e89",
+      "hash": "sha256:6e833a0d3e750460eb35cbc02cbbda982531dbd81df5f1b5c4465ba740510c01",
       "invariants_ref": "invariants/orbit.md#window",
       "purpose": "DST-aware tz window builder"
     },
     {
       "id": "cpl-cpbc-formulas",
       "file": "api/ads/overview.ts",
-      "line_start": 565,
-      "line_end": 566,
-      "start_pattern": "c.cpl = counts.paidLeads",
+      "line_start": 602,
+      "line_end": 603,
+      "start_pattern": "c.cpl = c.spend > 0 && counts.paidLeads",
       "end_spec": "+1",
-      "hash": "sha256:4b9aa062b7b7ba0980cb43cfb6bb334c4aa93b8fa608210efdc51be48ed782fa",
+      "hash": "sha256:f266088c090b8475469caad3c8a6fe0857a8163a490a327ac270a92dc892261c",
       "invariants_ref": "invariants/orbit.md#orbit-e3",
       "purpose": "CPL and CPBC formulas"
     },
     {
       "id": "overview-aggregation",
       "file": "api/ads/overview.ts",
-      "line_start": 657,
-      "line_end": 697,
+      "line_start": 704,
+      "line_end": 753,
       "start_pattern": "let spend = 0;",
       "end_spec": "until@cpbc: anyCallsKnown@1",
-      "hash": "sha256:851d505ac955536f3dfdbb017c61a94cb7dfca09740dfecc7295afe9b56145c5",
+      "hash": "sha256:0fb2c8c4274d0c1a15e633c2f76ace31f086e3be1bf08d0186e6f0cd69b57287",
       "invariants_ref": "invariants/orbit.md#orbit-e4",
       "purpose": "cross-client SUM aggregation"
     },
@@ -94,8 +94,8 @@
     {
       "id": "requireSession-audit-bypass",
       "file": "api/_db.ts",
-      "line_start": 456,
-      "line_end": 469,
+      "line_start": 460,
+      "line_end": 473,
       "start_pattern": "const auditToken = process.env.AUDIT_TOKEN",
       "end_spec": "until@expiresAt: new Date@2",
       "hash": "sha256:f442af09edeca4260567db54c8d9b1eca86bc3a453aac41a32deec4e1ab9b00b",
@@ -105,8 +105,8 @@
     {
       "id": "audit-endpoint-conversion-shortcut",
       "file": "api/ads/audit.ts",
-      "line_start": 57,
-      "line_end": 63,
+      "line_start": 58,
+      "line_end": 64,
       "start_pattern": "'dashboard_self_reference' = ground_truth is the dashboard's OWN number",
       "end_spec": "until@ground_truth_source: 'dashboard_self_reference'@0",
       "hash": "sha256:b5e57e10284733b159095982910b0605cab475bf32b39346948277d11cdb02ee",
